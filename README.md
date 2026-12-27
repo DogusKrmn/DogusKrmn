@@ -1,7 +1,3 @@
-# Merhaba, ben Doğuş 👋
-
-Python ve JavaScript ile yerel dil modelleri, algoritmalar ve görüntü işleme üzerine projeler geliştiriyorum. Bir algoritmanın hangi yolu seçtiğini veya bir modelin yanıt verirken ne kadar metin kullandığını arayüzde görmeyi seviyorum.
-
 ## Yerel dil modelleri
 
 ### [LeetCode Qwen Asistan](https://github.com/DogusKrmn/leetcode-qwen-assistant)
@@ -10,7 +6,18 @@ LeetCode çözerken editörden ayrılmadan Türkçe ipucu alabilmek için bir Ch
 
 ### [RAG ile Token Optimizasyonu](https://github.com/DogusKrmn/rag-token-optimization)
 
-Bir soruyu yanıtlamak için modelin belgenin ne kadarını okuması gerekiyor? Aynı soruyu Qwen3-8B’ye önce belgenin tamamıyla, sonra yalnızca ilgili bölümlerle soruyorum. İki yanıtı, seçilen metinleri, token sayılarını ve işlem sürelerini yan yana karşılaştırıyorum.
+Bir yapay zekâ modelinin doğru ve eksiksiz bir cevap verebilmesi için bir belgenin tamamını okuması gerekiyor mu? Bu sorudan yola çıkarak RAG (Retrieval-Augmented Generation) mimarisinin token tüketimi, yanıt kalitesi ve işlem süresi üzerindeki etkilerini araştırdığım bir proje geliştirdim.
+
+Projede, Ollama üzerinden yerel olarak çalıştırdığım Qwen3-8B dil modelini kullanarak iki farklı yaklaşımı karşılaştırıyorum.
+
+- **Full Context** — Belgenin tamamını modele göndererek cevap üretiyorum.
+- **Optimized RAG** — Makine öğrenmesi yöntemleriyle soruyla en alakalı metin parçalarını belirleyip yalnızca bu bölümleri modele gönderiyorum.
+
+Geliştirdiğim arayüz üzerinden her iki yöntemin ürettiği cevapları, tükettiği token miktarını, işlem sürelerini ve modele gönderilen içerikleri yan yana inceleyebiliyorum.
+
+Bu projedeki temel amacım, büyük dil modellerinin sınırlı bağlam pencerelerini daha verimli kullanmak, gereksiz token tüketimini azaltmak ve bunu yaparken cevap kalitesinin ne ölçüde korunabildiğini deneysel olarak araştırmak. Aynı zamanda yerel donanımlarda daha verimli çalışabilecek yapay zekâ sistemleri üzerine deneyim kazanıyorum.
+
+**Kullandığım teknolojiler:** Python · Ollama · Qwen3-8B · RAG · Machine Learning · NLP
 
 ## Algoritmalar ve görüntü işleme
 
